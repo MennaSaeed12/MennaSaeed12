@@ -1,63 +1,134 @@
-<h2 data-importer="text" align="left">Hi 👋! My name is Menna Saeed and I'm AI abd machine learning Engineer and front-end developer </h2>
+# Hi, I'm Menna Saeed 👋
 
-###
+### 👩‍💻 AI & Software Engineer | Computer Science Student | Front-End Developer 🤖
 
-<div data-importer="stats" align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/stats-output/stats.svg?hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false" height="150" alt="stats graph"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/languages-output/languages.svg?locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false" height="150" alt="languages graph"  />
-</div>
+I am a Computer Science student and an aspiring AI & Software Engineer with a strong interest in building intelligent and practical software solutions.
 
-###
+My journey combines **Artificial Intelligence, Data Science, Machine Learning, Deep Learning, Computer Vision, Software Engineering, and Front-End Development**.
 
-<img data-importer="image" align="right" height="150" src="https://i.imgflip.com/65efzo.gif"  />
+I enjoy solving problems, building projects, exploring new technologies, and continuously developing my technical skills. I am passionate about transforming ideas into real-world applications through code and intelligent technologies.
 
-###
+---
 
-<div data-importer="techs" align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="30" alt="typescript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="30" alt="react logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" height="30" alt="csharp logo"  />
-</div>
+## 🚀 About Me
 
-###
+* 🎓 Computer Science Student
+* 👩‍💻 Aspiring AI & Software Engineer
+* 🌐 Front-End Developer
+* 🤖 Passionate about Artificial Intelligence
+* 📊 Interested in AI & Data Science
+* 🧠 Studied Machine Learning & Deep Learning
+* 👁️ Interested in Computer Vision
+* 🐍 Python Programmer
+* 💻 Experienced with C++ and Object-Oriented Programming
+* 🧩 Interested in Data Structures, Algorithms & Problem Solving
+* 🔍 Passionate about Research, Exploration & Continuous Learning
+* 👩‍🏫 Programming & ICT Instructor
 
-<div data-importer="socials" align="left">
-  <img src="https://img.shields.io/static/v1?message=Youtube&logo=youtube&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="youtube logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Twitch&logo=twitch&label=&color=9146FF&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="twitch logo"  />
-  <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="discord logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo"  />
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo"  />
-</div>
+---
 
-###
+## 🧠 Artificial Intelligence & Data Science
 
-<br clear="both">
+My AI journey covers:
 
-<img data-importer="snake" src="https://raw.githubusercontent.com/maurodesouza/maurodesouza/snake-output/snake.svg" alt="Snake animation" />
+* Artificial Intelligence Fundamentals
+* Machine Learning
+* Deep Learning
+* Data Science
+* Computer Vision
+* Data Analysis
+* AI Applications
+* Intelligent Systems
+* Model Training & Evaluation
+* Python for AI & Data Science
 
-###
-<!--
-**MennaSaeed12/MennaSaeed12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 💻 Software Engineering & Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* Python
+* C++
+* JavaScript
+* Object-Oriented Programming (OOP)
+* Data Structures
+* Algorithms
+* Problem Solving
+* Software Engineering
+* Software Development
+
+---
+
+## 🌐 Front-End Development
+
+I have experience with:
+
+* HTML5
+* CSS3
+* JavaScript
+* Responsive Web Design
+* Web Page Structure & Styling
+* User Interface Development
+
+---
+
+## 🛠️ Technologies & Tools
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,html,css,git,github,vscode" />
+</p>
+
+---
+
+## 🎯 My Career Goal
+
+> To become an AI & Software Engineer who builds intelligent software systems and combines Artificial Intelligence with Software Engineering to solve real-world problems.
+
+---
+
+## 💡 What I Love
+
+🤖 Artificial Intelligence
+🧠 Machine Learning & Deep Learning
+👁️ Computer Vision
+📊 AI & Data Science
+💻 Software Engineering
+🌐 Front-End Development
+🧩 Problem Solving
+🔍 Research & Technology Exploration
+🚀 Building Real-World Projects
+
+---
+
+## 📌 Featured Projects
+
+🚀 **AI & Machine Learning Projects**
+Exploring intelligent systems and machine learning applications.
+
+👁️ **Computer Vision Projects**
+Building projects that enable computers to understand and process visual information.
+
+💻 **Software Engineering Projects**
+Developing applications using programming, OOP, data structures, and problem-solving techniques.
+
+🌐 **Front-End Projects**
+Creating interactive and responsive web applications using HTML, CSS, and JavaScript.
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+---
+
+## 🌱 Always Learning. Always Building. Always Exploring.
+
+<p align="center">
+  <b>Building the future with AI, Software Engineering, and Technology 🚀</b>
+</p>
