@@ -1,8 +1,5 @@
 <p align="center">
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=220&section=header&text=Menna%20Saeed&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Software%20Engineer%20%7C%20Computer%20Science%20Student&descAlignY=60&descSize=20"
-    width="100%"
-  />
+  
 </p>
 
 <h1 align="center">Hi, I'm Menna Saeed 👋</h1>
@@ -128,7 +125,7 @@ I have experience with:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=MennaSaeed12&show_icons=true&theme=tokyonight" />
+  
 </p>
 
 <p align="center">
